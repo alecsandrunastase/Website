@@ -243,8 +243,8 @@ export const App = ({ initialPath }) => {
 const TransformationsCarousel = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const cases = [
-{ img: "/img/lp/caz-arcada-superioara-zambet.webp", title: "Reabilitarea arcadei superioare - Înainte și După" },
-{ img: "/img/lp/caz-arcada-superioara-intraoral.webp", title: "Reabilitarea arcadei superioare - Înainte și După" },
+{ img: "/img/lp/caz-arcada-superioara-zambet.webp", title: "Dinți ficși pe arcada superioară - Înainte și După" },
+{ img: "/img/lp/caz-arcada-superioara-intraoral.webp", title: "Dinți ficși pe arcada superioară - Înainte și După" },
 { img: "/caz-all-on-x-bimaxilar-inainte-dupa.jpeg", title: "All-on-X Bimaxilar - Înainte și După" },
 { img: "/img/lp/coroana-emax-inainte-dupa.webp", title: "Coroană E-MAX - Înainte și După" },
 { img: "/caz-reabilitare-completa-inainte-dupa.jpeg", title: "Reabilitare orală completă - Înainte și După" },

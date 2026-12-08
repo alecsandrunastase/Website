@@ -44,6 +44,8 @@ export default {
         { href: '#intrebari-frecvente', label: 'Întrebări' },
     ],
     cases: [
+        { src: '/img/lp/caz-arcada-superioara-zambet.webp', w: 1200, h: 933, caption: 'Dinți ficși pe arcada superioară' },
+        { src: '/img/lp/caz-arcada-superioara-intraoral.webp', w: 1200, h: 1159, caption: 'Dinți ficși pe arcada superioară, vedere intraorală' },
         { src: '/img/lp/caz-all-on-x-bimaxilar.webp', w: 900, h: 642, caption: 'All-on-X pe ambele arcade' },
         { src: '/img/lp/caz-implanturi-all-on-x.webp', w: 900, h: 1125, caption: 'Reabilitare cu implanturi All-on-X' },
         { src: '/img/lp/all-on-6-definitiva.webp', w: 900, h: 900, caption: 'All-on-6, lucrare definitivă' },
