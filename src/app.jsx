@@ -8,7 +8,6 @@ import {
     ClipboardCheck, Heart, Microscope, Monitor, Sparkles, Trophy,
 } from 'lucide';
 import { ServicePage } from './service-page.jsx';
-import { BlackFridayPoster, blackFridayActive } from './black-friday.jsx';
 import implantDentar from './content/implant-dentar-mioveni.mjs';
 import dintiFicsi from './content/dinti-ficsi-mioveni.mjs';
 
@@ -244,6 +243,8 @@ export const App = ({ initialPath }) => {
 const TransformationsCarousel = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const cases = [
+{ img: "/img/lp/caz-arcada-superioara-zambet.webp", title: "Reabilitarea arcadei superioare - Înainte și După" },
+{ img: "/img/lp/caz-arcada-superioara-intraoral.webp", title: "Reabilitarea arcadei superioare - Înainte și După" },
 { img: "/caz-all-on-x-bimaxilar-inainte-dupa.jpeg", title: "All-on-X Bimaxilar - Înainte și După" },
 { img: "/img/lp/coroana-emax-inainte-dupa.webp", title: "Coroană E-MAX - Înainte și După" },
 { img: "/caz-reabilitare-completa-inainte-dupa.jpeg", title: "Reabilitare orală completă - Înainte și După" },
@@ -825,12 +826,6 @@ const FormSection = ({ eager = false }) => (
                 </div>
                 <p>Peste <span className="text-[#1a1a1a] font-bold">8.000+</span> pacienți fericiți</p>
             </div>
-
-            {blackFridayActive && (
-                <div className="lg:hidden w-[280px] max-w-full mx-auto mb-12 bg-white p-2 rounded-2xl shadow-xl border border-gray-50 -rotate-2">
-                    <BlackFridayPoster hideMedia="(min-width: 1024px)" sizes="280px" className="w-full h-auto rounded-xl" />
-                </div>
-            )}
         </div>
 
         {/* Image Area with Floating Cards */}
@@ -877,13 +872,6 @@ const FormSection = ({ eager = false }) => (
                     </div>
                 </div>
             </div>
-
-            {/* Afișul Black Friday, ca al treilea card peste poza clinicii */}
-            {blackFridayActive && (
-                <div className="absolute bottom-[3%] -left-10 w-[270px] bg-white p-2 rounded-2xl shadow-2xl border border-gray-50 -rotate-3">
-                    <BlackFridayPoster hideMedia="(max-width: 1023px)" sizes="270px" className="w-full h-auto rounded-xl" />
-                </div>
-            )}
         </div>
     </div>
 </section>
