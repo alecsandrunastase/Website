@@ -100,14 +100,14 @@ const StickyWidgets = () => (
 
 // Lista de prețuri — folosită de pagina Servicii & Prețuri și de llms.txt (scripts/build.mjs).
 export const PRICE_LIST = [
-            { category: "CONSULTAȚIE", items: [{ name: "Consultație, plan de tratament + deviz estimativ", price: "250 lei" }] },
+            { category: "CONSULTAȚIE", items: [{ name: "Consultație, plan de tratament + deviz estimativ", price: "Gratuit" }] },
             { category: "PROFILAXIE", items: [{ name: "Igienizare profesională (detartraj + periaj profesional + airflow – ambele arcade)", price: "350–400 lei" }, { name: "Fluorizare dentară/dinte", price: "30 lei" }] },
             { category: "TRATAMENTUL ODONTAL", items: [{ name: "Obturație foto 1 suprafață", price: "250 lei" }, { name: "Obturație foto 2 suprafețe", price: "300 lei" }, { name: "Obturație foto 3 suprafețe", price: "350 lei" }, { name: "Reconstrucție coronară mare", price: "400 lei" }] },
             { category: "TRATAMENTUL AFECȚIUNILOR PULPARE", items: [{ name: "Extirpare (scoatere nerv) – monoradiculari + pluriradiculari", price: "300 lei" }, { name: "Obturație canal definitivă (inclusiv plombă sau/și pivot fibră) – monoradiculari (inclusiv premolari)", price: "700 lei" }, { name: "Obturație canal definitivă (inclusiv plombă sau/și pivot fibră) – pluriradiculari (molari)", price: "850 lei" }, { name: "Pivot fibră de sticlă", price: "200 lei" }] },
             { category: "PEDODONȚIE (tratamente copii)", items: [{ name: "Extracție dinte temporar (mobil)", price: "150 lei" }, { name: "Extracție dinte temporar fără rizaliză (fără mobilitate)", price: "200 lei" }, { name: "Sigilare dentară dinte definitiv", price: "250 lei" }, { name: "Obturație dinte temporar", price: "250 lei" }, { name: "Tratament endodontic dinți temporari", price: "350 lei" }] },
             { category: "TRATAMENTUL AFECȚIUNILOR PARODONȚIULUI MARGINAL", items: [{ name: "Chiuretaj parodontal în câmp închis/dinte", price: "100 lei" }, { name: "Imobilizare prin bandă de fibră de sticlă/dinte", price: "150 lei" }] },
-            { category: "CHIRURGIE", items: [{ name: "Extracție dinte parodontotic (mobil)", price: "150 lei" }, { name: "Extracție dinte monoradicular (frontal)", price: "250 lei" }, { name: "Extracție dinte pluriradicular (molar, premolar)", price: "250–350 lei" }, { name: "Extracție molar de minte", price: "300–450 lei" }, { name: "Grefă liberă țesut keratinizat (recoltare de pe cerul gurii)", price: "2500 lei" }, { name: "Rezecție apicală", price: "1000 lei" }, { name: "Extracție dinte inclus (în funcție de dificultate)", price: "500–800 lei" }, { name: "Extracție dinte semi-inclus (în funcție de dificultate)", price: "400–600 lei" }, { name: "Gingivectomie / arcadă", price: "800 lei" }] },
-            { category: "IMPLANT – ETAPE INTERMEDIARE", items: [{ name: "Descoperire sau montare în timpul intervenției capă de vindecare implant", price: "250 lei" }, { name: "Descoperire sau montare în timpul intervenției MUA (bont protetic multi-unit) implant + capă", price: "450 lei" }] },
+            { category: "CHIRURGIE", items: [{ name: "Extracție dinte parodontotic (mobil)", price: "150 lei" }, { name: "Extracție dinte monoradicular (frontal)", price: "250 lei" }, { name: "Extracție dinte pluriradicular (molar, premolar)", price: "250–350 lei" }, { name: "Extracție molar de minte", price: "300–450 lei" }, { name: "Grefă liberă țesut keratinizat (recoltare de pe cerul gurii)", price: "2000 lei" }, { name: "Rezecție apicală", price: "1000 lei" }, { name: "Extracție dinte inclus (în funcție de dificultate)", price: "500–800 lei" }, { name: "Extracție dinte semi-inclus (în funcție de dificultate)", price: "400–600 lei" }, { name: "Gingivectomie / arcadă", price: "800 lei" }] },
+            { category: "IMPLANT – ETAPE INTERMEDIARE", items: [{ name: "Descoperire sau montare în timpul intervenției capă de vindecare implant", price: "250 lei" }, { name: "Descoperire și/sau montare în timpul intervenției MUA (bont protetic multi-unit) implant + capă", price: "400 lei" }] },
             { category: "PROTETICĂ", items: [{ name: "Șlefuire (pilire) / dinte", price: "80–100 lei" }, { name: "Coroană metalo-ceramică total fizionomică", price: "650 lei" }, { name: "Coroană metalo-ceramică parțial fizionomică (3/4)", price: "550 lei" }, { name: "Coroană ZIRCONIU pe dinte", price: "950 lei" }, { name: "Coroană ZIRCONIU pe implant (inclusiv bontul protetic T-base)", price: "1350 lei" }, { name: "Bont implant custom ZIRCONIU", price: "500 lei" }, { name: "Coroană acrilică provizorie (laborator)", price: "200 lei" }, { name: "Dinte provizoriu pe implant: 500 lei (inclus bont protetic), intermediarii (cei care sunt in aer) 200 lei/buc", price: "500 lei" }, { name: "Coroană acrilică provizorie (cabinet)", price: "150 lei" }, { name: "Fațete dentare E-MAX", price: "1250 lei" }, { name: "RCR (pivot metalic)", price: "200 lei" }, { name: "Proteză acrilică totală/parțială CLASICĂ / arcadă", price: "2500 lei" }, { name: "Proteză totală/parțială ELASTICĂ / arcadă", price: "3000 lei" }, { name: "Proteză scheletată (include sisteme speciale) / arcadă", price: "5000 lei" }, { name: "Proteza Kemeny (se adauga cate 100 lei/ dinte pentru fiecare dinte adaugat in plus) ", price: "300 lei/1 DINTE" }, { name: "Ablație coroană dentară (îndepărtare-tăiere)/bucată", price: "100 lei" }, { name: "Ablație RCR (pivot)", price: "250 lei" }, { name: "Gutieră pentru bruxism, albire, contenție / arcadă", price: "500 lei" }, { name: "Rebazăre proteză", price: "400 lei" }, { name: "Reparație proteză", price: "400 lei" }, { name: "Lucrare fixă titan compozit (12 dinți)", price: "11.999 lei" }, { name: "Lucrare fixă titan zirconiu (12 dinți)", price: "13.499 lei" }] },
             { category: "IMPLANTOLOGIE", items: [{ name: "Implant standard (doar șurub)", price: "2000 lei" }, { name: "Adiție osoasă / implant", price: "2000 lei" }, { name: "Sinus lifting + adiție osoasă", price: "4000–5000 lei" }, { name: "All-on-4 standard (4 implanturi, dinți provizorii incluși)", price: "de la 10.999 lei" }, { name: "All-on-5 standard (5 implanturi, dinți provizorii incluși)", price: "de la 12.499 lei" }, { name: "All-on-6 standard (6 implanturi, dinți provizorii incluși)", price: "de la 13.999 lei" }] },
             { category: "ESTETICĂ", items: [{ name: "Aplicare bijuterii dentare (bijuterie inclusă)", price: "350 lei" }, { name: "Albire profesională cu lampă", price: "1300 lei" }, { name: "Albire endo/dinte", price: "300 lei" }] },
@@ -243,6 +243,8 @@ export const App = ({ initialPath }) => {
 const TransformationsCarousel = () => {
     const [currentIndex, setCurrentIndex] = useState(0);
     const cases = [
+{ img: "/img/lp/caz-ambele-arcade-zambet.webp", title: "Reabilitare pe ambele arcade - Înainte și După" },
+{ img: "/img/lp/caz-ambele-arcade-intraoral.webp", title: "Reabilitare pe ambele arcade - Înainte și După" },
 { img: "/img/lp/caz-arcada-superioara-zambet.webp", title: "Dinți ficși pe arcada superioară - Înainte și După" },
 { img: "/img/lp/caz-arcada-superioara-intraoral.webp", title: "Dinți ficși pe arcada superioară - Înainte și După" },
 { img: "/caz-all-on-x-bimaxilar-inainte-dupa.jpeg", title: "All-on-X Bimaxilar - Înainte și După" },
@@ -298,7 +300,7 @@ setCurrentIndex((prevIndex) => (prevIndex - 1 + cases.length) % cases.length);
             </div>
             <button onClick={prevSlide} aria-label="Cazul anterior" className="absolute -left-4 md:-left-16 top-1/2 -translate-y-1/2 bg-white hover:bg-gray-100 text-[#5a1018] p-4 rounded-full shadow-xl transition-all transform hover:scale-110 z-20 border border-gray-100"><Icon name="chevron-left" size={28} /></button>
             <button onClick={nextSlide} aria-label="Cazul următor" className="absolute -right-4 md:-right-16 top-1/2 -translate-y-1/2 bg-white hover:bg-gray-100 text-[#5a1018] p-4 rounded-full shadow-xl transition-all transform hover:scale-110 z-20 border border-gray-100"><Icon name="chevron-right" size={28} /></button>
-            <div className="flex justify-center mt-8">
+            <div className="flex flex-wrap justify-center mt-8">
                 {cases.map((_, idx) => (
                     <button key={idx} onClick={() => setCurrentIndex(idx)} aria-label={`Cazul ${idx + 1}`} aria-current={idx === currentIndex ? 'true' : undefined} className="p-1.5">
                         <span className={`block h-3 rounded-full transition-all duration-300 ${idx === currentIndex ? 'bg-white w-8' : 'w-3 bg-white/30 hover:bg-white/50'}`} />
@@ -666,10 +668,10 @@ const FormSection = ({ eager = false }) => (
                                 <span className="text-[#5a1018] font-bold tracking-[0.2em] uppercase text-xs">Povestea Noastră</span>
                             </div>
                             <h1 className="text-4xl md:text-5xl font-black text-[#1a1a1a] leading-tight">
-                                Clinica Dr. Năstase,<br/> peste 10 ani în Mioveni
+                                Clinica Dr. Năstase,<br/> peste 11 ani în Mioveni
                             </h1>
                             <p className="text-gray-600 leading-relaxed text-lg">
-                                Clinica Dr. Năstase este rezultatul a peste 10 ani de activitate medicală continuă, construită pe profesionalism, experiență clinică solidă și respect față de fiecare pacient care ne trece pragul.
+                                Clinica Dr. Năstase este rezultatul a peste 11 ani de activitate medicală continuă, construită pe profesionalism, experiență clinică solidă și respect față de fiecare pacient care ne trece pragul.
                             </p>
                             <p className="text-gray-600 leading-relaxed">
                                 De-a lungul timpului, mii de pacienți ne-au ales pentru soluții stomatologice moderne, sigure și personalizate. Credem că medicina dentară de calitate se bazează pe experiență reală, educație continuă și o echipă unită, care pune pacientul pe primul loc.
@@ -680,7 +682,7 @@ const FormSection = ({ eager = false }) => (
                                 <img src="/552820832_1376931314435867_160457293706625402_n.jpg" alt="Clinica Dr. Năstase" className="w-full h-full object-cover" />
                              </div>
                              <div className="absolute -bottom-6 -left-6 bg-[#5a1018] text-white p-8 rounded-xl shadow-xl hidden md:block">
-                                <p className="text-4xl font-black mb-1">8.000+</p>
+                                <p className="text-4xl font-black mb-1">8.500+</p>
                                 <p className="text-xs uppercase tracking-widest opacity-80">Pacienți Tratați</p>
                              </div>
                         </div>
@@ -705,7 +707,7 @@ const FormSection = ({ eager = false }) => (
         </p>
         <div className="space-y-4 text-gray-600">
             <p>
-                Și-a început parcursul profesional în anul 2013, acumulând astazi <strong>12 ani de experiență medicală</strong>. Este medic cu competență în implantologie, cu pregătire avansată în reabilitări orale complexe, inclusiv sistemul <strong>All-on-X</strong> și tratamentul cazurilor severe de atrofie osoasă, fără adiții de os.
+                Și-a început parcursul profesional în anul 2013, acumulând astăzi <strong>peste 13 ani de experiență medicală</strong>. Este medic cu competență în implantologie, cu pregătire avansată în reabilitări orale complexe, inclusiv sistemul <strong>All-on-X</strong> și tratamentul cazurilor severe de atrofie osoasă, fără adiții de os.
             </p>
             <p>
                 Formarea sa profesională include cursuri internaționale de specialitate susținute de medici recunoscuți la nivel european, precum <strong>Tommaso Grandi (Italia)</strong> și <strong>Bernardo Sousa (Portugalia)</strong>, axate pe soluții moderne pentru cazuri dificile, unde precizia și experiența fac diferența.
@@ -824,7 +826,7 @@ const FormSection = ({ eager = false }) => (
                         </div>
                     ))}
                 </div>
-                <p>Peste <span className="text-[#1a1a1a] font-bold">8.000+</span> pacienți fericiți</p>
+                <p>Peste <span className="text-[#1a1a1a] font-bold">8.500</span> de pacienți diferiți</p>
             </div>
         </div>
 

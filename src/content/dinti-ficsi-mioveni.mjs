@@ -2,7 +2,7 @@
 // Granița anti-canibalizare: aici e arcada completă pe implanturi. Implantul unitar aparține paginii
 // /implant-dentar-mioveni/ — doar link, fără H2 pe subiect.
 // Produsul are nume propriu („market of one”): Dinți Ficși Dr. Năstase — identic peste tot pe pagină.
-// Toate afirmațiile vin din sursele clinicii: lista de prețuri (PRICE_LIST din src/app.jsx, noiembrie 2026),
+// Toate afirmațiile vin din sursele clinicii: lista de prețuri (PRICE_LIST din src/app.jsx, decembrie 2026),
 // pagina Implantologie, pagina Despre noi și articolele de blog ale clinicii.
 
 const PRODUCT = 'Dinți Ficși Dr. Năstase';
@@ -33,8 +33,8 @@ export default {
         text: 'Fiecare pacient este tratat cu atenție, empatie și responsabilitate, iar fiecare plan de tratament este adaptat nevoilor reale, nu soluțiilor standardizate.',
         by: 'Dr. Alexandru Năstase, fondatorul clinicii',
     },
-    byline: 'Conținut revizuit medical de **Dr. Alexandru Năstase**, medic stomatolog · Actualizat: noiembrie 2026',
-    facts: ['În Mioveni din 2013', 'Tomografie 3D înainte de orice implant', 'Lucrare fixă pe 4-6 implanturi', 'Toate etapele în aceeași clinică'],
+    byline: 'Conținut revizuit medical de **Dr. Alexandru Năstase**, medic stomatolog · Actualizat: decembrie 2026',
+    facts: ['În Mioveni din 2015', 'Tomografie 3D înainte de orice implant', 'Lucrare fixă pe 4-6 implanturi', 'Toate etapele în aceeași clinică'],
     anchors: [
         { href: '#cazuri', label: 'Cazuri' },
         { href: '#in-os', label: 'Cum arată în os' },
@@ -170,7 +170,7 @@ export default {
             type: 'money',
             mode: 'arch',
             title: 'Cât costă Dinții Ficși Dr. Năstase',
-            intro: 'Prețuri din lista actuală a clinicii, noiembrie 2026, pe arcadă, cu implanturi standard. Prețul final îl primești în planul de tratament scris, după consultație și tomografie.',
+            intro: 'Prețuri din lista actuală a clinicii, decembrie 2026, pe arcadă, cu implanturi standard. Prețul final îl primești în planul de tratament scris, după consultație și tomografie.',
             configs: [
                 { id: 'a4', name: 'All-on-4 standard', price: 10999, include: ['4 implanturi standard', 'Lucrarea provizorie fixă'] },
                 { id: 'a5', name: 'All-on-5 standard', price: 12499, include: ['5 implanturi standard', 'Lucrarea provizorie fixă'] },
@@ -181,7 +181,7 @@ export default {
                 { id: 'tz', name: 'Titan-zirconiu, 12 dinți', price: 13499 },
             ],
             exclude: [
-                ['Consultație, plan de tratament și deviz', '250 lei'],
+                ['Consultație, plan de tratament și deviz', '0 lei'],
                 ['Extracție dinte mobil / molar', '150 / 250-350 lei'],
                 ['Adiție osoasă, pe implant, doar dacă e nevoie', '2.000 lei'],
                 ['Sinus lifting cu adiție osoasă, doar dacă e nevoie', '4.000-5.000 lei'],

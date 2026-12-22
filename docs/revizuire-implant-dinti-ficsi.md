@@ -11,7 +11,7 @@ Paginile sunt finale: conțin doar informații confirmate din sursele clinicii (
 
 ### Implant dentar
 
-1. **Tomografia 3D (CBCT):** se face în clinică sau la un centru partener? Cât costă și e inclusă în consultația de 250 lei?
+1. **Tomografia 3D (CBCT):** se face în clinică sau la un centru partener? Cât costă și e inclusă în consultația gratuită?
 2. **Intervalele de preț:** sinus lifting cu adiție osoasă 4.000–5.000 lei și extracția de molar 250–350 lei. Ce determină prețul de la fiecare capăt al intervalului? (CMSR cere prețuri complete și clare.)
 3. **Exemplul de cost total** (3.600 lei pentru un dinte): trebuie adăugată tomografia, dacă se plătește separat?
 4. **Eșecul osteointegrării:** ce politică are clinica pentru reinserarea implantului (condiții, cost)?
@@ -20,7 +20,7 @@ Paginile sunt finale: conțin doar informații confirmate din sursele clinicii (
 
 5. **Sedarea:** e disponibilă în clinică? Dacă da, cu ce preț?
 6. **Lucrarea provizorie fixă:** în cât timp după intervenție se montează de regulă (am scris 24–72 de ore, dacă situația clinică permite)?
-7. **Bonturile multi-unit (MUA, 450 lei bucata):** sunt incluse în prețurile All-on-4/5/6 standard de 10.999 / 12.499 / 13.999 lei?
+7. **Bonturile multi-unit (MUA, 400 lei bucata):** sunt incluse în prețurile All-on-4/5/6 standard de 10.999 / 12.499 / 13.999 lei?
 8. **Prețurile All-on „de la”:** ce anume ridică prețul peste valoarea afișată? (CMSR cere prețuri complete și clare, iar „prețuri începând de la” e un exemplu de formulare interzisă.)
 9. **Exemplele de cost total pe arcadă** (de la 22.998 lei pentru All-on-4 standard cu titan-compozit, până la 27.498 lei pentru All-on-6 standard cu titan-zirconiu): mai trebuie adăugat ceva în afară de consultație și extracții?
 10. **Alimentația după intervenție:** recomandarea de 6–8 săptămâni fără alimente tari e corectă pentru protocolul clinicii?

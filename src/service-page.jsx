@@ -361,7 +361,7 @@ const Doctor = ({ s, portrait }) => (
                 <div>
                     <H2>Medicul care te tratează</H2>
                     <p className="mt-8 text-3xl font-black text-[#1a1a1a]">Dr. Alexandru Năstase</p>
-                    <p className="mt-1 text-lg text-[#5c5456]">Medic stomatolog, fondatorul clinicii · în Mioveni din 2013</p>
+                    <p className="mt-1 text-lg text-[#5c5456]">Medic stomatolog, fondatorul clinicii · în Mioveni din 2015</p>
                     <div className="mt-6 space-y-5 text-lg leading-relaxed text-[#3a3335]">
                         <p>E firesc să vrei să știi pe mâna cui te lași. La noi, implanturile le planifică și le inserează Dr. Alexandru Năstase. Același medic te vede la consultație, la intervenție și la controale, așa că nu povestești istoricul de la capăt la fiecare vizită.</p>
                         <p>Formarea lui include cursuri internaționale de implantologie cu Tommaso Grandi (Italia) și Bernardo Sousa (Portugalia), axate pe cazurile cu os puțin și pe reabilitările complexe.</p>

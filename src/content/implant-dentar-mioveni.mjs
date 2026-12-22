@@ -1,13 +1,13 @@
 // Pagina /implant-dentar-mioveni/ — cuvânt cheie principal: „implant dentar Mioveni”.
 // Granița anti-canibalizare: aici e implantul unitar sau pentru câțiva dinți. Arcada completă
 // (All-on-X, dinți ficși, dantură fixă) aparține paginii /dinti-ficsi-mioveni/ — doar link, fără H2 pe subiect.
-// Toate afirmațiile vin din sursele clinicii: lista de prețuri (PRICE_LIST din src/app.jsx, noiembrie 2026),
+// Toate afirmațiile vin din sursele clinicii: lista de prețuri (PRICE_LIST din src/app.jsx, decembrie 2026),
 // pagina Implantologie, pagina Despre noi și articolele de blog ale clinicii.
 
 export default {
     meta: {
         title: 'Implant Dentar Mioveni: Prețuri și Etape | Dr. Năstase',
-        description: 'Implant dentar în Mioveni: implant standard 2.000 lei, coroană zirconiu pe implant 1.350 lei, consultație 250 lei. Planificare pe CT 3D, plan scris.',
+        description: 'Implant dentar în Mioveni: implant standard 2.000 lei, coroană zirconiu pe implant 1.350 lei. Planificare pe CT 3D, plan scris.',
     },
     schema: {
         lastReviewed: '2026-10-05',
@@ -30,8 +30,8 @@ export default {
         text: 'Fiecare pacient este tratat cu atenție, empatie și responsabilitate, iar fiecare plan de tratament este adaptat nevoilor reale, nu soluțiilor standardizate.',
         by: 'Dr. Alexandru Năstase, fondatorul clinicii',
     },
-    byline: 'Conținut revizuit medical de **Dr. Alexandru Năstase**, medic stomatolog · Actualizat: noiembrie 2026',
-    facts: ['În Mioveni din 2013', 'Implant standard: 2.000 lei', 'Tomografie 3D înainte de orice implant', 'Coroană din zirconiu pe implant'],
+    byline: 'Conținut revizuit medical de **Dr. Alexandru Năstase**, medic stomatolog · Actualizat: decembrie 2026',
+    facts: ['În Mioveni din 2015', 'Implant standard: 2.000 lei', 'Tomografie 3D înainte de orice implant', 'Coroană din zirconiu pe implant'],
     anchors: [
         { href: '#preturi', label: 'Cât costă' },
         { href: '#etape', label: 'Etape' },
@@ -54,7 +54,7 @@ export default {
             type: 'money',
             mode: 'tooth',
             title: 'Cât costă un implant dentar în Mioveni',
-            intro: 'Prețuri din lista actuală a clinicii, noiembrie 2026. Bifează ce se potrivește cazului tău și vezi totalul pentru un dinte. Prețul final îl primești în planul de tratament scris, după consultație și tomografie.',
+            intro: 'Prețuri din lista actuală a clinicii, decembrie 2026. Bifează ce se potrivește cazului tău și vezi totalul pentru un dinte. Prețul final îl primești în planul de tratament scris, după consultație și tomografie.',
             base: [
                 ['Implant standard (șurubul)', 2000],
                 ['Capă de vindecare', 250],
@@ -66,10 +66,10 @@ export default {
                 { id: 'aditie', label: 'Adiție osoasă, dacă osul nu e suficient', price: 2000 },
             ],
             exclude: [
-                ['Consultație, plan de tratament și deviz', '250 lei'],
+                ['Consultație, plan de tratament și deviz', '0 lei'],
                 ['Extracție dinte frontal / molar', '250 / 250-350 lei'],
                 ['Sinus lifting cu adiție osoasă, doar dacă e nevoie', '4.000-5.000 lei'],
-                ['Grefă de țesut keratinizat, doar dacă e nevoie', '2.500 lei'],
+                ['Grefă de țesut keratinizat, doar dacă e nevoie', '2.000 lei'],
             ],
             after: 'Intervalele depind de dificultatea intervenției, stabilită pe tomografie. Lista completă e pe pagina [Servicii și prețuri](/servicii-si-preturi/#implantologie), iar ghidul [cât costă un implant dentar](/blog/cat-costa-un-implant-dentar-2026-ce-include-pretul/) explică fiecare componentă.',
         },
@@ -174,7 +174,7 @@ export default {
             type: 'faq',
             title: 'Întrebări frecvente despre implantul dentar',
             items: [
-                { q: 'Cât costă un implant dentar în Mioveni?', a: 'În clinica noastră, implantul standard costă 2.000 lei, capa de vindecare 250 lei și coroana din zirconiu pe implant 1.350 lei. Un dinte complet, fără adiție osoasă, costă 3.600 lei, plus consultația de 250 lei.' },
+                { q: 'Cât costă un implant dentar în Mioveni?', a: 'În clinica noastră, implantul standard costă 2.000 lei, capa de vindecare 250 lei și coroana din zirconiu pe implant 1.350 lei. Un dinte complet, fără adiție osoasă, costă 3.600 lei. Consultația, cu plan de tratament și deviz, nu se plătește.' },
                 { q: 'Cât durează tot tratamentul cu implant?', a: 'De regulă 3-6 luni de la consultație până la coroana definitivă. Dacă e nevoie de adiție osoasă separată, durata poate ajunge la 8-12 luni. Etapele, în ghidul despre [etapele implantului dentar](/blog/etapele-implantului-dentar-durata-tratament/).' },
                 { q: 'Ce analize îmi trebuie înainte de implant?', a: 'Tomografia 3D (CBCT) e necesară pentru planificare. În funcție de istoricul medical, medicul poate cere analize de sânge. Lista completă e în ghidul despre [analizele înainte de implant](/blog/analize-inainte-de-implant-dentar/).' },
                 { q: 'Rămân fără dinte cât timp se integrează implantul?', a: 'În zona frontală, de obicei nu: se poate monta o lucrare provizorie, dacă situația clinică permite. În zonele laterale, golul temporar se discută la consultație.' },

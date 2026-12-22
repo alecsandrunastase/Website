@@ -159,7 +159,7 @@ const dayRo = { Monday: 'luni', Tuesday: 'marți', Wednesday: 'miercuri', Thursd
 const priceOf = (needle) => PRICE_LIST.flatMap((c) => c.items).find((i) => i.name.includes(needle))?.price;
 const llms = `# ${BUSINESS.name}
 
-> Clinică stomatologică în Mioveni, județul Argeș: implant dentar, dinți ficși pe implanturi (All-on-X), stomatologie generală, protetică, ortodonție și stomatologie pentru copii. Medic coordonator: Dr. Alexandru Năstase, activ în Mioveni din 2013.
+> Clinică stomatologică în Mioveni, județul Argeș: implant dentar, dinți ficși pe implanturi (All-on-X), stomatologie generală, protetică, ortodonție și stomatologie pentru copii. Medic coordonator: Dr. Alexandru Năstase, activ în Mioveni din 2015.
 
 - Adresă: ${ADDRESS_TEXT}
 - Telefon / WhatsApp: 0771 292 813

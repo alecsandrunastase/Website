@@ -42,7 +42,7 @@ export const PAGES = {
     },
     about: {
         title: 'Despre noi – Dentist în Mioveni | Clinica Dr. Năstase',
-        description: 'Peste 10 ani de stomatologie în Mioveni. Cunoaște medicii dentiști, ortodonții și asistentele Clinicii Dentare Dr. Alexandru Năstase.',
+        description: 'Peste 11 ani de stomatologie în Mioveni. Cunoaște medicii dentiști, ortodonții și asistentele Clinicii Dentare Dr. Alexandru Năstase.',
     },
     // Pagină-hub: NU ține „implant dentar Mioveni” / „dinți ficși Mioveni” (le dețin paginile dedicate).
     implantology: {
@@ -51,7 +51,7 @@ export const PAGES = {
     },
     pricing: {
         title: 'Prețuri Stomatologie Mioveni | Clinica Dr. Năstase',
-        description: 'Prețuri stomatologie Mioveni: consultație 250 lei, implant standard 2.000 lei, All-on-4 standard de la 10.999 lei. Lista completă.',
+        description: 'Prețuri stomatologie Mioveni: implant standard 2.000 lei, All-on-4 standard de la 10.999 lei, coroană zirconiu 950 lei. Lista completă.',
     },
     contact: {
         title: 'Contact Dentist Mioveni | Clinica Dr. Năstase',

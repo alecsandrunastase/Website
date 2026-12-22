@@ -22,7 +22,7 @@ export const dentistNode = () => ({
     })),
     medicalSpecialty: ['Dentistry', 'Implantology', 'Orthodontics', 'Pedodontics'],
     founder: { '@type': 'Physician', name: 'Dr. Alexandru Năstase' },
-    foundingDate: '2013',
+    foundingDate: '2015',
     sameAs: BUSINESS.sameAs,
 });
 
